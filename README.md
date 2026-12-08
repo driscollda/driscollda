@@ -13,3 +13,18 @@ The dated history follows the project from repeated résumé uploads to the day 
 ## Related work
 
 I built a local work queue to track ownership, blockers and next steps across projects. I also make short AI education videos about what these problems look like from the user’s side.
+
+## Current projects
+
+[Listen to the project titles](https://raw.githubusercontent.com/driscollda/driscollda/main/audio/project-titles-december-8.mp3)
+
+- Persistent Memory
+- NodeConnect
+- MORIS
+- Network Incident Notifications
+- Spoken Passphrase Authentication
+- Device Privacy
+- Kids’ Learning Room
+- Codex Allowance Tracker
+- RF Shielding
+- AI Education and Accessible Project Updates
