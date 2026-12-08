@@ -16,7 +16,7 @@ I built a local work queue to track ownership, blockers and next steps across pr
 
 ## Current projects
 
-[Listen to the project titles](https://raw.githubusercontent.com/driscollda/driscollda/main/audio/project-titles-december-8.mp3)
+[Listen to the project titles](https://raw.githubusercontent.com/driscollda/driscollda/main/project-titles-with-token-audit.mp3)
 
 - Persistent Memory
 - NodeConnect
@@ -28,3 +28,5 @@ I built a local work queue to track ownership, blockers and next steps across pr
 - Codex Allowance Tracker
 - RF Shielding
 - AI Education and Accessible Project Updates
+- Token Usage Audit
+
