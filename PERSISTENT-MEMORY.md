@@ -2,6 +2,20 @@
 
 When I open a new chat and say “let’s pick up where we left off,” I want it to know what we finished, what I corrected, and what still needs doing. I direct the project and set the tests. AI coding assistants help me build and evaluate the prototype. The question I use to judge it is simple. What answer does the person actually get before they have to explain themselves again?
 
+[Listen to the December update](https://raw.githubusercontent.com/driscollda/driscollda/main/audio/memory-2026-12-12.mp3) · [Read as plain text](https://raw.githubusercontent.com/driscollda/driscollda/main/PERSISTENT-MEMORY.md) · [All projects](https://github.com/driscollda)
+
+## December 2026 · What changed and what stayed put
+
+**December 3 · A new chat still had the old appointment.** In a fictional schedule, brake service was Tuesday at 9:15 in the morning. I said it had moved to Thursday. A new chat still gave me Tuesday. After I explicitly saved the correction, another new chat gave me Thursday and said the time was unconfirmed. The Friday tire appointment stayed at 2:45 in the afternoon. That distinction matters to me. I want telling my assistant once to be enough.
+
+**December 3 · A change of subject.** We changed a delivery plan for three trays of seedlings, talked about a radio quiz, then asked, “What do you think I should do?” In a staged conversation, the first answer picked the new destination but left out some labeling instructions. The installed version couldn’t find the notes for that case.
+
+**December 4 · Same question, different words.** I had tried a link in three separate Codex chats. In an existing chat, a direct search found my correction about those attempts. A natural rewording missed it. In a controlled replay with four phrasings, the original version found the correction twice and the revised version found it all four times. That measured finding the note. I still want to see what a fresh chat tells me on its first try.
+
+**December 5 · A correct note can still lead to a wrong answer.** Two fictional badge orders used different printers. Asked about one specific order, the assistant got the printer right. Asked about “the badges,” the revised version picked one order even though both fit. I wanted it to ask which one I meant.
+
+**December 12 · What if the assistant already has the notes?** Four answers matched the review key, including one that left an unknown start time open. I gave the ongoing chat the fictional information up front and checked the recorded answers afterward. That tests how the assistant uses information it can see. It leaves the harder question open. Will a new chat find the right information on its own?
+
 ## 2024–2025 · Why I started
 
 **February 22 and 27, 2024 · The first dated requests I found.** On February 22, I asked Gemini whether it could keep one personal detail on my phone so it would have it next time. Five days later, I asked whether it could use my storage to keep things we discussed. I wanted to come back to ideas I might otherwise forget. Those conversations date the idea. The exact day I began building the software is still unknown.
@@ -79,4 +93,4 @@ When I open a new chat and say “let’s pick up where we left off,” I want i
 
 A new chat should be able to answer “who’s taking care of that now?” from the latest agreement. If it has only the request to take over, it should name the last confirmed owner and explain what’s missing. I want that to work on an unfamiliar example, on the first reply, without my supplying an old conversation or a summary that gives away the answer.
 
-Updated November 28, 2026.
+Updated December 12, 2026.
