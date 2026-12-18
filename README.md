@@ -2,13 +2,13 @@
 
 I worked my way from Level 1 technician to senior system administrator. I used ticket queues throughout my career. When someone else picked up a job, I wanted them to know what changed while they were away. I want the same thing from my AI assistant.
 
-[Listen to this project overview](https://raw.githubusercontent.com/driscollda/driscollda/main/audio/projects-2026-12-12.mp3) · [Read as plain text](https://raw.githubusercontent.com/driscollda/driscollda/main/README.md) · [Browse the dated memory tests](https://github.com/driscollda/driscollda/blob/main/PERSISTENT-MEMORY.md)
+[Listen to this project overview](https://raw.githubusercontent.com/driscollda/driscollda/main/audio/projects-2026-12-18.mp3) · [Read as plain text](https://raw.githubusercontent.com/driscollda/driscollda/main/README.md) · [Browse the dated memory tests](https://github.com/driscollda/driscollda/blob/main/PERSISTENT-MEMORY.md)
 
 [More demonstrations, including the shop assistant and live conversation tests](https://github.com/driscollda/driscollda/blob/main/DEMONSTRATIONS.md)
 
 ## Current projects
 
-**Updated December 12, 2026.** I design the tests and use AI coding assistants to help build the prototypes. These are selected results, including the misses. Dates refer to documented work.
+**Updated December 18, 2026.** I design the tests and use AI coding assistants to help build the prototypes. These are selected results, including the misses. Dates refer to documented work.
 
 ## Persistent Memory
 
@@ -62,7 +62,7 @@ I first asked about keeping information between conversations in February 2024. 
 
 ### Token Usage Audit
 
-**September 26 to December 8, 2026.** I also wanted to know what each job used. I verified one task’s token totals and reviewed how the counts break down. I still need a fair comparison before attributing a cost difference to the reasoning setting.
+**September 26 to December 18, 2026.** I asked whether turning up the reasoning level was worth the extra usage. On one model, both Low and Max got all 304 fictional tasks right. Max used about 75% more tokens in total. Tokens are units used to measure how much the model processes and generates. This test doesn’t predict when my ChatGPT allowance will run out.
 
 ## Physical research
 
