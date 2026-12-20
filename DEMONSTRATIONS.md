@@ -19,3 +19,19 @@ I switched between the shop and operations screens and came back to the shop. Sa
 ## Live conversation
 
 The conversation prototype received a live text response. The microphone and camera checks used simulated inputs. I’m leaving real-world voice and video performance open until I have those results.
+
+## How often can luck look like skill?
+
+December 17, 2026 · [Listen to this example](https://raw.githubusercontent.com/driscollda/driscollda/main/audio/luck-2026-12-17.mp3)
+
+I asked whether AI could help find a winning strategy. We started with 1,000 ideas that all had the same chance of success. None had any predictive advantage.
+
+Codex ran 10,000 simulated searches on my PC. Each time, it picked the highest of 1,000 independent random scores. One score had about a 0.135% chance of beating the cutoff. With a thousand chances, 7,371 searches produced a standout.
+
+We tested those same picks once on fresh random data. Only 11 cleared the cutoff again.
+
+Now when someone shows me a winner, I want to know how many ideas they tried first.
+
+I asked the question. Codex built and ran the simulation. No trades were involved.
+
+[Original simulation idea by kodr](https://x.com/0xKodr/status/2133301191635550209) · [Research on backtest overfitting](https://escholarship.org/uc/item/4hn4t174)
