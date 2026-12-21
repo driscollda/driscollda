@@ -35,3 +35,15 @@ Now when someone shows me a winner, I want to know how many ideas they tried fir
 I asked the question. Codex built and ran the simulation. No trades were involved.
 
 [Original simulation idea by kodr](https://x.com/0xKodr/status/2133301191635550209) · [Research on backtest overfitting](https://escholarship.org/uc/item/4hn4t174)
+
+## Relay · The Room Changed
+
+[Compare the two handoffs](https://relay-handoff-driscoll.dazzlingbud4.chatgpt.site/) · [Listen to the demo (1:07)](https://relay-handoff-driscoll.dazzlingbud4.chatgpt.site/relay.mp3)
+
+Recorded November 22, 2026 · Published December 21, 2026
+
+At 9:16, a fictional print workshop moved from the Cedar Room to Willow Studio. I used the same local AI model in both roles. One assistant wrote a note for the next one.
+
+When the first assistant received only the original schedule, the second named the Cedar Room. When the first got the correction too, the second named Willow Studio. In both runs, the second assistant kept the 10 a.m. start and said it didn’t know who would bring supplies.
+
+You can switch between the two recorded runs and read each note. Finding the correction on its own is a separate test.
