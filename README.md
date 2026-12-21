@@ -4,6 +4,10 @@ I worked my way from Level 1 technician to senior system administrator. I used t
 
 [Listen to this project overview](https://raw.githubusercontent.com/driscollda/driscollda/main/audio/projects-2026-12-18.mp3) · [Read as plain text](https://raw.githubusercontent.com/driscollda/driscollda/main/README.md) · [Browse the dated memory tests](https://github.com/driscollda/driscollda/blob/main/PERSISTENT-MEMORY.md)
 
+**[Relay · The Room Changed](https://relay-handoff-driscoll.dazzlingbud4.chatgpt.site/)** · [Listen to the demo (1:07)](https://relay-handoff-driscoll.dazzlingbud4.chatgpt.site/relay.mp3)
+
+A workshop moved at 9:16. One AI assistant briefed another. Where would the second one send you? Compare two recorded handoffs from the same fictional workshop.
+
 [More demonstrations, including the shop assistant and live conversation tests](https://github.com/driscollda/driscollda/blob/main/DEMONSTRATIONS.md)
 
 ## Current projects
